@@ -1,0 +1,4 @@
+# optus-music
+Optus Music è il client musicale per Android ispirato alle moderne app di streaming: veloce, pulito e basato sul catalogo di YouTube Music.
+
+
