@@ -1,6 +1,6 @@
 # optus-music
-Optus Music è il client musicale per Android ispirato alle moderne app di streaming: veloce, pulito e basato sul catalogo di YouTube Music.
+Optus Music is the music client for Android inspired by modern streaming apps: fast, clean, and powered by the YouTube Music catalog.
 
-- app in fase di rilascio
+- App coming soon (oppure upcoming release)
 
 <img src="intro.jpg" alt="Schermata Intro" width="220" /> <img src="brano.jpg" alt="Schermata Player" width="220" />
